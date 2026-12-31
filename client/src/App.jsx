@@ -26,7 +26,7 @@ import {
   Trash2,
 } from 'lucide-react';
 
-const API_BASE = import.meta.env.VITE_API_URL || (import.meta.env.VITE_API_URL || 'http://localhost:5000/api/services');
+const API_BASE = import.meta.env.VITE_API_URL && import.meta.env.VITE_API_URL.includes('vorr-lite') ? import.meta.env.VITE_API_URL : 'https://onrender.com';
 
 const typeIcons = {
   Frontend: Activity,
