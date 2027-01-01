@@ -1,6 +1,6 @@
-# Vörr-Lite: Cross-Service Dependency & Blast-Radius Explorer
+# VÃ¶rr-Lite: Cross-Service Dependency & Blast-Radius Explorer
 
-**Live Demo:** https://vercel.app  
+**Live Demo:** https://vorr-lite.vercel.app
 **Backend API:** https://onrender.com  
 **GitHub Repository:** https://github.com
 
@@ -11,7 +11,7 @@ Modern microservice and cloud-native environments suffer from **fragmented conte
 * **Hidden Downstream & Upstream Dependencies:** Changing an API contract, database schema, or shared cache without knowing every upstream consumer causes silent cascading outages.
 * **Slow Incident Triage (High MTTA/MTTR):** During live outages, on-call engineers lose valuable minutes manually tracing dependency chains to identify root causes and figure out which teams to page.
 
-**Vörr-Lite** solves this by uniting service metadata, Git repository links, cloud resource targets, and exposed API contracts into an **interactive dependency graph** paired with a **real-time Blast-Radius Chaos Simulator** and **Pre-Deploy Breaking Change Checker**.
+**VÃ¶rr-Lite** solves this by uniting service metadata, Git repository links, cloud resource targets, and exposed API contracts into an **interactive dependency graph** paired with a **real-time Blast-Radius Chaos Simulator** and **Pre-Deploy Breaking Change Checker**.
 
 ---
 
@@ -25,18 +25,18 @@ Modern microservice and cloud-native environments suffer from **fragmented conte
 ```text
 vorr-lite/
 +-- client/                     # React + Vite + Tailwind + React Flow UI
-¦   +-- src/
-¦   ¦   +-- App.jsx             # Interactive topology graph, inspector & simulators
-¦   ¦   +-- index.css           # Tailwind CSS configuration
-¦   +-- vite.config.js
+Â¦   +-- src/
+Â¦   Â¦   +-- App.jsx             # Interactive topology graph, inspector & simulators
+Â¦   Â¦   +-- index.css           # Tailwind CSS configuration
+Â¦   +-- vite.config.js
 +-- server/                     # Node.js + Express REST API
-¦   +-- config/db.js            # MongoDB Atlas connection handler
-¦   +-- controllers/            # CRUD, demo topology seeder & blast-radius controller
-¦   +-- middleware/             # ObjectId validator & centralized error handler
-¦   +-- models/ServiceNode.js   # Self-referencing Mongoose service graph schema
-¦   +-- routes/                 # RESTful API route definitions
-¦   +-- services/               # BFS reverse-dependency blast-radius engine
-¦   +-- server.js
+Â¦   +-- config/db.js            # MongoDB Atlas connection handler
+Â¦   +-- controllers/            # CRUD, demo topology seeder & blast-radius controller
+Â¦   +-- middleware/             # ObjectId validator & centralized error handler
+Â¦   +-- models/ServiceNode.js   # Self-referencing Mongoose service graph schema
+Â¦   +-- routes/                 # RESTful API route definitions
+Â¦   +-- services/               # BFS reverse-dependency blast-radius engine
+Â¦   +-- server.js
 +-- README.md
 ```
 
